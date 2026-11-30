@@ -19,6 +19,9 @@ const VOZ_NOMBRE = process.env.VOZ_NOMBRE;
 
 // paso 9: envía el texto al modelo de voz y devuelve los bytes del audio
 async function generarVoz(texto) {
+  // limpiar el texto: quitar saltos de línea y espacios dobles para Groq Orpheus
+  texto = texto.replace(/\n/g, ' ').replace(/\s+/g, ' ').trim();
+
   let cuerpo;
   let headers = {
     'Authorization': 'Bearer ' + VOZ_API_KEY

@@ -94,6 +94,9 @@ Sin título, sin markdown, sin comillas, sin corchetes, sin emojis y sin notas a
     console.log('Aviso: el verso superó los 200 caracteres y fue recortado.');
   }
 
+  // normalizar para la API de voz: unir líneas con espacios y quitar espacios dobles
+  verso = verso.replace(/\n/g, ' ').replace(/\s+/g, ' ').trim();
+
   return verso;
 }
 
