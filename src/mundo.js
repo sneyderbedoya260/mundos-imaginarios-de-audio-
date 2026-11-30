@@ -46,7 +46,8 @@ function crearMundo(args) {
   const sentimientos = [args[2], args[3], args[4]];
 
   // el id son los primeros 8 caracteres del hash de { situacion, mundo, sentimientos }
-  // sin incluir creadoEn, para que el id sea siempre el mismo con los mismos datos
+  // sin incluir creadoEn: si se incluyera, el id cambiaria en cada ejecucion
+  // y nunca se podrian reutilizar los archivos generados
   const id = hash({ situacion, mundo, sentimientos }).slice(0, 8);
 
   return {
