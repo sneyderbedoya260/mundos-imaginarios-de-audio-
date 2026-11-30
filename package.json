@@ -9,6 +9,14 @@
   "keywords": ["versos", "ia", "texto-a-voz", "mundo-imaginario"],
   "author": "Mauro",
   "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mauro/versos-ia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mauro/versos-ia/issues"
+  },
+  "homepage": "https://github.com/mauro/versos-ia#readme",
   "dependencies": {
     "object-hash": "^3.0.0"
   }
