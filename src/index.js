@@ -43,14 +43,18 @@ async function main() {
   if (fs.existsSync(rutaAudio)) {
     console.log('Paso 3: el audio ya existía, no se llamó al modelo de voz.');
   } else {
-    // el verso que se envía se lee desde el archivo .txt guardado
-    const textoParaVoz = fs.readFileSync(rutaVerso, 'utf-8');
-    const bytes = await voz.generarVoz(textoParaVoz);
-    const rutaGuardada = voz.guardarAudio(id, bytes);
-    console.log('Paso 3: audio guardado en ' + rutaGuardada);
+    try {
+      // el verso que se envía se lee desde el archivo .txt guardado
+      const textoParaVoz = fs.readFileSync(rutaVerso, 'utf-8');
+      const bytes = await voz.generarVoz(textoParaVoz);
+      const rutaGuardada = voz.guardarAudio(id, bytes);
+      console.log('Paso 3: audio guardado en ' + rutaGuardada);
+    } catch (errorVoz) {
+      console.log('Paso 3: no se pudo generar el audio (' + errorVoz.message + '). El programa continua sin audio.');
+    }
   }
 
-  console.log('Listo. Escucha la carpeta audios/');
+  console.log('Listo. Revisa las carpetas data/, versos/ y audios/');
 }
 
 main().catch(function (error) {
