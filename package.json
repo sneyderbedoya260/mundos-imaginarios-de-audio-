@@ -11,12 +11,12 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mauro/versos-ia.git"
+    "url": "https://github.com/sneyderbedoya260/mundos-imaginarios-de-audio-.git"
   },
   "bugs": {
-    "url": "https://github.com/mauro/versos-ia/issues"
+    "url": "https://github.com/sneyderbedoya260/mundos-imaginarios-de-audio-.git/issues"
   },
-  "homepage": "https://github.com/mauro/versos-ia#readme",
+  "homepage": "https://github.com/sneyderbedoya260/mundos-imaginarios-de-audio-.git#readme",
   "dependencies": {
     "object-hash": "^3.0.0"
   }
